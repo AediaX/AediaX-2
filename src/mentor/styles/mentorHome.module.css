@@ -1,0 +1,138 @@
+.container {
+  min-height: 100vh;
+  background-color: #fef7e0;
+}
+
+.appBar {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+.menuButton {
+  margin-right: 16px;
+}
+
+.title {
+  flex-grow: 1;
+}
+
+.avatar {
+  background-color: #ff9800 !important;
+  width: 40px !important;
+  height: 40px !important;
+  border: 2px solid white;
+}
+
+.drawer {
+  width: 280px;
+}
+
+.drawerHeader {
+  padding: 20px;
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+  color: white;
+  text-align: center;
+}
+
+.mainContent {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcomeSection {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.welcomeTitle {
+  margin-bottom: 8px !important;
+  font-weight: 700 !important;
+  color: #333;
+}
+
+.statsGrid {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.statCard {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  border-radius: 12px !important;
+  border-top: 4px solid #ff9800 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  background-color: white;
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+}
+
+.quickActions {
+  margin-top: 40px;
+}
+
+.actionCard {
+  border-radius: 12px !important;
+  border-top: 4px solid #4caf50 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  background-color: white;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.actionButton {
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+}
+
+/* Mentor specific styling */
+.actionButton:first-child {
+  background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%) !important;
+  color: white !important;
+}
+
+.actionButton:last-child {
+  border-color: #ff9800 !important;
+  color: #ff9800 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .statsGrid {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .statCard {
+    min-width: 100%;
+    max-width: 100%;
+  }
+  
+  .actionButtons {
+    flex-direction: column;
+  }
+  
+  .actionButton {
+    width: 100%;
+  }
+  
+  .mainContent {
+    padding: 16px;
+  }
+  
+  .welcomeTitle {
+    font-size: 1.8rem !important;
+  }
+}

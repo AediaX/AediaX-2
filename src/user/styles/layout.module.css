@@ -1,0 +1,108 @@
+/* ================= Container ================= */
+.container {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: black !important;
+}
+
+/* ================= AppBar ================= */
+.appBar {
+  background: rgba(247, 247, 247, 0.95);
+  backdrop-filter: blur(10px);
+    color: black !important;
+}
+
+.logoBox {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 38px;
+  margin-right: 8px;
+}
+
+.appTitle {
+  font-weight: 600;
+  color: #222222;
+}
+
+/* ================= Drawer Backdrop ================= */
+.drawerBackdrop {
+  background: rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* ================= Glassmorphism Drawer ================= */
+.drawerPaper {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 0 28px 28px 0;
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.3s ease;
+}
+
+/* ================= iOS Drag Handle ================= */
+.dragHandle {
+  width: 45px;
+  height: 5px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  margin: 12px auto;
+}
+
+/* ================= Drawer Header ================= */
+.drawerHeader {
+  padding: 20px;
+  text-align: center;
+}
+
+.drawerAvatar {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  border: 2px solid #1976d2;
+}
+
+.drawerName {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* ================= Drawer Items ================= */
+.drawerItem {
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.drawerItem:hover {
+  background: rgba(25, 118, 210, 0.15);
+}
+
+.drawerItem .MuiListItemIcon-root {
+  color: #1976d2;
+}
+
+/* ================= Main Content ================= */
+.mainContent {
+  padding: 24px;
+}
+
+/* ================= Mobile ================= */
+@media (max-width: 768px) {
+  .drawerPaper {
+    width: 300px;
+  }
+
+  .mainContent {
+    padding: 14px;
+  }
+}
